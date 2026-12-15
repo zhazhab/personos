@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "timezone": "local",
+  "quiet_hours": {
+    "start_hour": 23,
+    "end_hour": 7,
+    "end_minute": 30
+  },
+  "routines": [
+    {
+      "id": "daily_morning_brief",
+      "name": "每日晨报与饮食目标",
+      "description": "每天 08:05 汇总今日日程与待办、训练准入与课表、蛋白/碳水/参考热量目标 → 幂等写入主对话并推送 Mac 通知与飞书机器人，0 token 纯只读。",
+      "domain": "general",
+      "handler": "daily_morning_brief",
+      "executor": "script",
+      "push_mode": "always",
+      "enabled": true,
+      "schedule": {
+        "kind": "daily",
+        "hour": 8,
+        "minute": 5,
+        "catch_up_hours": 6
+      },
+      "sync_before_run": false,
+      "notify": true,
+      "only_on_hosts": [],
+      "params": {
+        "feishu": true
+      }
+    },
+    {
+      "id": "weekly_training_review",
+      "name": "周日训练复盘",
+      "description": "读取本周骑行功率、力量记录与 Apple 健康（睡眠/HRV/体重）→ 核算负荷与恢复趋势 → 产出只读周复盘报告，给出下周改进重点。",
+      "domain": "body",
+      "handler": "weekly_training_review",
+      "executor": "script",
+      "push_mode": "always",
+      "enabled": true,
+      "schedule": {
+        "kind": "weekly",
+        "weekday": 6,
+        "hour": 20,
+        "minute": 0,
+        "catch_up_hours": 36
+      },
+      "sync_before_run": true,
+      "notify": true,
+      "only_on_hosts": [],
+      "params": {
+        "sync_cycling": true,
+        "sync_xunji": true
+      }
+    },
+    {
+      "id": "weekly_training_plan",
+      "name": "下周训练课表草稿",
+      "description": "结合当前恢复信号与下周主课路线图 → 自动排好周一至周日「骑行×力量×补给」与降级预案 → 产出只读草稿，确认后才写回训记或 Intervals.icu。",
+      "domain": "body",
+      "handler": "weekly_training_plan",
+      "executor": "script",
+      "push_mode": "always",
+      "enabled": true,
+      "schedule": {
+        "kind": "weekly",
+        "weekday": 6,
+        "hour": 20,
+        "minute": 30,
+        "catch_up_hours": 36
+      },
+      "sync_before_run": true,
+      "notify": true,
+      "only_on_hosts": [],
+      "params": {
+        "sync_cycling": true,
+        "sync_xunji": true,
+        "run_strength_propose": true,
+        "target_week_mode": "auto"
+      }
+    },
+    {
+      "id": "memory_dream",
+      "name": "每晚整理对话记忆",
+      "description": "扫描今日新增对话 → 提炼长期偏好候选草稿，并核对到期的可证伪决策 → 仅生成待确认草稿，绝不静默改写 USER.md。",
+      "domain": "general",
+      "handler": "memory_dream",
+      "executor": "ai",
+      "push_mode": "asked",
+      "enabled": true,
+      "schedule": {
+        "kind": "daily",
+        "hour": 22,
+        "minute": 15,
+        "catch_up_hours": 12
+      },
+      "sync_before_run": false,
+      "notify": true,
+      "only_on_hosts": [],
+      "params": {
+        "offline": false
+      }
+    }
+  ]
+}

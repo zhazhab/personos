@@ -1,0 +1,188 @@
+name: PersonOS
+options:
+  bundleIdPrefix: com.personos
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+  xcodeVersion: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    CODE_SIGN_STYLE: Automatic
+    GENERATE_INFOPLIST_FILE: NO
+targets:
+  PersonOS:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Sources
+      - path: Assets.xcassets
+    dependencies:
+      - target: PersonOSWidget
+        embed: true
+    info:
+      path: Info.plist
+      properties:
+        AppIdentifierPrefix: $(AppIdentifierPrefix)
+        CFBundleDisplayName: PersonOS
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleURLTypes:
+          - CFBundleURLName: com.personos.ios
+            CFBundleURLSchemes:
+              - personos
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSHealthShareUsageDescription: 用于读取你的 Apple 健康数据（睡眠分期、HRV、静息心率、体重体脂、活动与基础热量消耗、步数与运动记录），仅通过局域网同步到你自己的 Mac PersonOS Hub。
+        NSHealthUpdateUsageDescription: 用于将你在 PersonOS 中记录的蛋白质、碳水与膳食热量同步写入 Apple 健康。
+        NSCameraUsageDescription: 用于拍摄食物照片，由本地 Agent 自动识别估算热量、蛋白质与碳水摄入。
+        NSCalendarsFullAccessUsageDescription: 用于在「今天」展示当日日程并与 AI 协同安排训练时段，以及一键将重要计划加入 Apple 日历。
+        NSRemindersFullAccessUsageDescription: 用于在「今天」展示未完成提醒事项，并支持将待处理任务、还款日与公司复核一键写入 Apple 提醒事项。
+        NSCalendarsUsageDescription: 用于读取今日日程并支持一键将训练与复核计划加入 Apple 日历。
+        NSRemindersUsageDescription: 用于读取未完成提醒并支持一键将待处理事项写入 Apple 提醒事项。
+        NSLocalNetworkUsageDescription: 用于在家庭局域网内与你的 Mac PersonOS Hub 双向同步个人数据（仅限局域网通信，不上传第三方服务器）。
+        NSBonjourServices:
+          - _http._tcp
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        UIBackgroundModes:
+          - fetch
+        BGTaskSchedulerPermittedIdentifiers:
+          - com.personos.ios.refresh
+    entitlements:
+      path: PersonOS.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.background-delivery: true
+        keychain-access-groups:
+          - $(AppIdentifierPrefix)com.personos.ios
+          - $(AppIdentifierPrefix)com.personos.ios.shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.personos.ios
+        PRODUCT_NAME: PersonOS
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "2.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: Info.plist
+        CODE_SIGN_ENTITLEMENTS: PersonOS.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+  PersonOSMac:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Sources
+        excludes:
+          - App/PersonOSIntents.swift
+      - path: Assets.xcassets
+    info:
+      path: macOS/Info.plist
+      properties:
+        CFBundleDisplayName: PersonOS
+        CFBundleName: PersonOS
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.productivity
+        NSHighResolutionCapable: true
+        CFBundleURLTypes:
+          - CFBundleURLName: com.personos.mac
+            CFBundleURLSchemes:
+              - personos
+        NSCalendarsFullAccessUsageDescription: 用于在「今天」展示当日日程并与 AI 协同安排训练时段，以及一键将重要计划加入 Apple 日历。
+        NSRemindersFullAccessUsageDescription: 用于在「今天」展示未完成提醒事项，并支持将待处理任务、还款日与公司复核一键写入 Apple 提醒事项。
+        NSCalendarsUsageDescription: 用于读取今日日程并支持一键将训练与复核计划加入 Apple 日历。
+        NSRemindersUsageDescription: 用于读取未完成提醒并支持一键将待处理事项写入 Apple 提醒事项。
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    entitlements:
+      path: macOS/PersonOSMac.entitlements
+      properties:
+        com.apple.security.app-sandbox: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.personos.mac
+        PRODUCT_NAME: PersonOS
+        MARKETING_VERSION: "2.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: macOS/Info.plist
+        CODE_SIGN_ENTITLEMENTS: macOS/PersonOSMac.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        COMBINE_HIDPI_IMAGES: YES
+        ENABLE_HARDENED_RUNTIME: NO
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+
+  PersonOSWidget:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Widget
+        excludes:
+          - Info.plist
+          - PersonOSWidget.entitlements
+      - path: Sources/Shared
+    dependencies:
+      - sdk: WidgetKit.framework
+      - sdk: SwiftUI.framework
+    info:
+      path: Widget/Info.plist
+      properties:
+        AppIdentifierPrefix: $(AppIdentifierPrefix)
+        CFBundleDisplayName: PersonOS 今日
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widget/PersonOSWidget.entitlements
+      properties:
+        keychain-access-groups:
+          - $(AppIdentifierPrefix)com.personos.ios.shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.personos.ios.widget
+        PRODUCT_NAME: PersonOSWidget
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "2.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: Widget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Widget/PersonOSWidget.entitlements
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+
+  PersonOSUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: UITests
+    dependencies:
+      - target: PersonOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.personos.ios.uitests
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: PersonOS
+        SWIFT_VERSION: "5.9"
+
+schemes:
+  PersonOS:
+    build:
+      targets:
+        PersonOS: all
+        PersonOSUITests: [test]
+    test:
+      targets:
+        - PersonOSUITests
+  PersonOSMac:
+    build:
+      targets:
+        PersonOSMac: all

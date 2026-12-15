@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppIdentifierPrefix</key>
+	<string>$(AppIdentifierPrefix)</string>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.personos.ios.refresh</string>
+	</array>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>PersonOS</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.personos.ios</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>personos</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_http._tcp</string>
+	</array>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>用于在「今天」展示当日日程并与 AI 协同安排训练时段，以及一键将重要计划加入 Apple 日历。</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>用于读取今日日程并支持一键将训练与复核计划加入 Apple 日历。</string>
+	<key>NSCameraUsageDescription</key>
+	<string>用于拍摄食物照片，由本地 Agent 自动识别估算热量、蛋白质与碳水摄入。</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>用于读取你的 Apple 健康数据（睡眠分期、HRV、静息心率、体重体脂、活动与基础热量消耗、步数与运动记录），仅通过局域网同步到你自己的 Mac PersonOS Hub。</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>用于将你在 PersonOS 中记录的蛋白质、碳水与膳食热量同步写入 Apple 健康。</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>用于在家庭局域网内与你的 Mac PersonOS Hub 双向同步个人数据（仅限局域网通信，不上传第三方服务器）。</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>用于在「今天」展示未完成提醒事项，并支持将待处理任务、还款日与公司复核一键写入 Apple 提醒事项。</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>用于读取未完成提醒并支持一键将待处理事项写入 Apple 提醒事项。</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UIRequiresFullScreen</key>
+	<true/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>

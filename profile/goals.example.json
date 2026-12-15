@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "cycling": {
+    "wkg_target": 3.5
+  },
+  "sleep": {
+    "target_hours": 7.5,
+    "window_nights": 14
+  },
+  "weight": {
+    "trend_window_days": 42,
+    "min_weigh_ins_per_week": 3,
+    "max_loss_pct_per_week": 1.0
+  }
+}

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN" data-appearance="auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <title>PersonOS</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <script>
+    /* Apply the saved appearance before first paint (no light/dark flash). */
+    (function () {
+      try {
+        var a = localStorage.getItem("personos.appearance");
+        if (a === "light" || a === "dark") document.documentElement.setAttribute("data-appearance", a);
+      } catch (e) { /* storage disabled */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#stage">跳到正文</a>
+
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a class="brand" href="#chat" aria-label="PersonOS · 对话">
+        <span class="brand-dot" id="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">PersonOS</span>
+      </a>
+      <nav class="tabs" aria-label="页面">
+        <a class="tab" href="#chat" data-nav="chat">对话</a>
+        <a class="tab" href="#today" data-nav="today">今天<span class="tab-badge" data-badge-for="today" hidden></span></a>
+        <a class="tab" href="#body" data-nav="body">身体</a>
+        <a class="tab" href="#finance" data-nav="finance">财务</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="search-btn" aria-label="搜索（⌘K）" title="搜索 ⌘K" data-icon="search"></button>
+        <button type="button" class="icon-btn" id="refresh-btn" aria-label="刷新（R）" title="刷新 R" data-icon="refresh"></button>
+        <button type="button" class="icon-btn" id="appearance-btn" aria-label="外观" title="外观 T" aria-haspopup="menu" aria-expanded="false" aria-controls="appearance-menu" data-icon="appearance"></button>
+        <a class="icon-btn" href="#system" data-nav="system" aria-label="系统" title="系统 ," data-icon="gear"></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="appearance-menu" role="menu" aria-label="外观" hidden>
+    <button type="button" class="menu-item" role="menuitemradio" data-appearance="auto" aria-checked="true">跟随系统</button>
+    <button type="button" class="menu-item" role="menuitemradio" data-appearance="light" aria-checked="false">浅色</button>
+    <button type="button" class="menu-item" role="menuitemradio" data-appearance="dark" aria-checked="false">深色</button>
+  </div>
+
+  <div class="menu" id="finance-add-menu" role="menu" aria-label="财务快捷操作" hidden>
+    <button type="button" class="menu-item" role="menuitem" data-finance-add="balance">校准 / 新增账户余额</button>
+    <button type="button" class="menu-item" role="menuitem" data-finance-add="trade">记一笔投资交易</button>
+  </div>
+
+  <main class="stage" id="stage" tabindex="-1">
+    <section class="page page-chat" id="page-chat" aria-label="对话"></section>
+    <section class="page" id="page-today" aria-label="今天" hidden></section>
+    <section class="page" id="page-body" aria-label="身体" hidden></section>
+    <section class="page" id="page-finance" aria-label="财务" hidden></section>
+    <section class="page" id="page-routines" aria-label="定时任务" hidden></section>
+    <section class="page" id="page-system" aria-label="系统" hidden></section>
+  </main>
+
+  <nav class="tabbar" aria-label="页面">
+    <a class="tabbar-item" href="#chat" data-nav="chat"><span data-icon="chat"></span><span>对话</span></a>
+    <a class="tabbar-item" href="#today" data-nav="today"><span data-icon="today"></span><span>今天</span><span class="tab-badge" data-badge-for="today" hidden></span></a>
+    <a class="tabbar-item" href="#body" data-nav="body"><span data-icon="heart"></span><span>身体</span></a>
+    <a class="tabbar-item" href="#finance" data-nav="finance"><span data-icon="wallet"></span><span>财务</span></a>
+  </nav>
+
+  <div class="sheet-backdrop" id="sheet-backdrop"></div>
+  <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" aria-hidden="true" inert>
+    <div class="sheet-grabber" aria-hidden="true"></div>
+    <header class="sheet-head">
+      <div class="sheet-titles">
+        <p class="sheet-kicker" id="sheet-kicker"></p>
+        <h2 class="sheet-title" id="sheet-title"></h2>
+      </div>
+      <a class="btn btn-tinted btn-sm" id="sheet-obsidian" href="#" hidden>在 Obsidian 打开</a>
+      <button type="button" class="icon-btn" id="sheet-close" aria-label="关闭" data-icon="close"></button>
+    </header>
+    <div class="sheet-badges" id="sheet-badges"></div>
+    <div class="sheet-body" id="sheet-body"></div>
+  </aside>
+
+  <div class="palette-backdrop" id="palette" hidden>
+    <div class="palette" role="dialog" aria-modal="true" aria-label="搜索">
+      <label class="palette-field">
+        <span data-icon="search"></span>
+        <input type="text" id="palette-input" placeholder="搜索页面、公司、报告或操作" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-results" aria-autocomplete="list" />
+        <kbd>esc</kbd>
+      </label>
+      <div class="palette-results" id="palette-results" role="listbox" aria-label="搜索结果"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toast-text"></span>
+    <button type="button" class="toast-action" id="toast-action" hidden></button>
+  </div>
+
+  <script src="/ui.js" defer></script>
+  <script src="/chat.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

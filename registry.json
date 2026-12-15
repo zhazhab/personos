@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "project": "personos",
+  "domains": [
+    {
+      "id": "body",
+      "name": "身体与训练追踪",
+      "path": "domains/body-tracing",
+      "entry_doc": "SKILL.md",
+      "snapshot_pattern": "data/unified/snapshot.json",
+      "snapshot_mode": "body_unified_snapshot",
+      "privacy": "personal_local",
+      "git_mode": "independent",
+      "freshness_sla_hours": 36
+    },
+    {
+      "id": "portfolio",
+      "name": "个人资产账本",
+      "path": "domains/portfolio",
+      "entry_doc": "README.md",
+      "snapshot_pattern": "devices/*/today.json",
+      "snapshot_mode": "portfolio_latest_non_stale",
+      "privacy": "strict_financial_local",
+      "git_mode": "independent",
+      "freshness_sla_hours": 36
+    },
+    {
+      "id": "investing-wiki",
+      "name": "个人投资知识库",
+      "path": "domains/llm-wiki",
+      "entry_doc": "AGENTS.md",
+      "snapshot_pattern": "20-wiki/investing/decisions/chat-conclusions.md",
+      "snapshot_mode": "wiki_pending_decisions",
+      "privacy": "research_shareable",
+      "git_mode": "independent",
+      "freshness_sla_hours": 720
+    },
+    {
+      "id": "cashflow",
+      "name": "账单与订阅监控",
+      "path": "domains/cashflow",
+      "entry_doc": "README.md",
+      "snapshot_pattern": "data/devices/*/snapshot.json",
+      "snapshot_mode": "cashflow_snapshot",
+      "privacy": "strict_financial_local",
+      "git_mode": "independent",
+      "freshness_sla_hours": 168
+    },
+    {
+      "id": "feed",
+      "name": "关注领域内容推送",
+      "path": "domains/feed",
+      "entry_doc": "README.md",
+      "snapshot_pattern": "data/snapshot.json",
+      "snapshot_mode": "feed_snapshot",
+      "privacy": "public_curated_local",
+      "git_mode": "independent",
+      "freshness_sla_hours": 48
+    }
+  ]
+}

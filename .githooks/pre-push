@@ -1,0 +1,33 @@
+#!/bin/zsh
+# Pre-push gate: whenever pushing changes touching hub/, ios/, tests/, or scripts/,
+# run the full Harness + Web Chrome E2E + iOS Simulator XCUITest suite automatically.
+set -euo pipefail
+
+ROOT=$(git rev-parse --show-toplevel)
+cd "$ROOT"
+
+CHANGED=""
+FORCE_PREMERGE=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [[ "$local_sha" == "0000000000000000000000000000000000000000" ]]; then
+    continue
+  fi
+  if [[ "$remote_sha" == "0000000000000000000000000000000000000000" ]]; then
+    NEW_COMMITS=$(git rev-list "$local_sha" --not --remotes 2>/dev/null || true)
+    if [[ -z "$NEW_COMMITS" ]]; then
+      FORCE_PREMERGE=1
+    else
+      while IFS= read -r sha; do
+        [[ -z "$sha" ]] && continue
+        CHANGED+="$(git diff-tree --no-commit-id --name-only -r --root "$sha")"$'\n'
+      done <<< "$NEW_COMMITS"
+    fi
+  else
+    CHANGED+="$(git diff --name-only "$remote_sha..$local_sha")"$'\n'
+  fi
+done
+
+if (( FORCE_PREMERGE )) || echo "$CHANGED" | grep -qE '^(hub/|ios/|tests/|scripts/)'; then
+  echo "[pre-push] 检测到 hub/ios/tests/scripts 改动（或新分支首次推送），自动执行合入前全量测试（Harness + Web + iOS）..."
+  "$ROOT/scripts/check.sh" --premerge
+fi

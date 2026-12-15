@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""PersonOS local A2A tool bridge (modeled on Persona's `personad tool`).
+
+Allows any local agent harness (`agy`, `claude`, `codex`) running inside a Herdr
+terminal pane or background subprocess to invoke all 6 Persona A2A tools without
+needing MCP wiring:
+
+  scripts/personos-tool a2a_sessions '{"presets":true}'
+  scripts/personos-tool a2a_read '{"session_id":"herdr:w11:p2","turns":4}'
+  scripts/personos-tool a2a_send '{"session_id":"herdr:w11:p2","message_id":"req-1","text":"..."}'
+  scripts/personos-tool a2a_get '{"task_id":"a2a_..."}'
+  scripts/personos-tool a2a_report '{"task_id":"a2a_...","status":"completed","message_id":"rep-1","text":"..."}'
+  scripts/personos-tool a2a_cancel '{"task_id":"a2a_..."}'
+
+Also accepts an optional leading `tool` keyword (`personos-tool tool <name> '<json>'`).
+Exits with code 3 and `kind: "unavailable"` when the Hub cannot be reached or times out.
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+
+READ_TOOLS = {
+    "a2a_sessions",
+    "a2a_read",
+    "a2a_get",
+    "memory_search",
+    "decision_list",
+    "personos_capabilities",
+    "domain_brief",
+    "body_query",
+    "cashflow_analyze",
+    "finance_overview",
+    "investing_query",
+    "routines_status",
+    "food_catalog_search",
+}
+ALL_TOOLS = READ_TOOLS | {"a2a_send", "a2a_report", "a2a_cancel", "food_catalog_upsert", "finance_balance_upsert"}
+
+
+def _emit(payload: dict, code: int = 0) -> int:
+    print(json.dumps(payload, ensure_ascii=False))
+    return code
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = list(sys.argv[1:] if argv is None else argv)
+    if args and args[0] == "tool":
+        args = args[1:]
+    if not args or args[0] in ("-h", "--help"):
+        return _emit(
+            {
+                "ok": False,
+                "error": "usage: personos-tool <a2a_sessions|a2a_read|a2a_send|a2a_get|a2a_report|a2a_cancel> '<json>'",
+                "tools": sorted(ALL_TOOLS),
+            },
+            2,
+        )
+
+    tool_name = args[0].strip().lower()
+    if tool_name not in ALL_TOOLS:
+        return _emit({"ok": False, "error": f"unknown_tool:{tool_name}", "tools": sorted(ALL_TOOLS)}, 2)
+
+    raw_json = args[1] if len(args) >= 2 else "{}"
+    try:
+        tool_args = json.loads(raw_json)
+        if not isinstance(tool_args, dict):
+            return _emit({"ok": False, "error": "arguments_must_be_json_object"}, 2)
+    except json.JSONDecodeError as exc:
+        return _emit({"ok": False, "error": f"invalid_json:{exc}"}, 2)
+
+    hub_url = (os.environ.get("PERSONOS_HUB_URL") or "http://127.0.0.1:8790").rstrip("/")
+    caller_sid = (os.environ.get("PERSONOS_A2A_SESSION_ID") or "").strip()
+    if not caller_sid and os.environ.get("HERDR_PANE_ID"):
+        caller_sid = f"herdr:{os.environ['HERDR_PANE_ID'].strip()}"
+    caller_pmode = (os.environ.get("PERSONOS_A2A_PERMISSION_MODE") or "read_only").strip()
+
+    body = json.dumps(
+        {
+            "tool": tool_name,
+            "args": tool_args,
+            "caller_session_id": caller_sid,
+            "caller_permission_mode": caller_pmode,
+        },
+        ensure_ascii=False,
+    ).encode("utf-8")
+
+    timeout_sec = 30.0 if tool_name in READ_TOOLS else 180.0
+    req = urllib.request.Request(
+        f"{hub_url}/api/a2a/tool",
+        data=body,
+        method="POST",
+        headers={"Content-Type": "application/json"},
+    )
+    token = (os.environ.get("PERSONOS_TOOL_TOKEN") or "").strip()
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+
+    parsed_hub = urllib.parse.urlparse(hub_url)
+    is_loopback = (parsed_hub.hostname or "").lower() in ("127.0.0.1", "localhost", "::1")
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({})) if is_loopback else urllib.request.build_opener()
+
+    try:
+        with opener.open(req, timeout=timeout_sec) as resp:
+            raw_out = resp.read().decode("utf-8")
+            data = json.loads(raw_out)
+            ok = bool(data.get("ok", True)) if isinstance(data, dict) else True
+            print(json.dumps(data, ensure_ascii=False))
+            return 0 if ok else 1
+    except urllib.error.HTTPError as exc:
+        raw_err = exc.read().decode("utf-8", errors="replace")
+        try:
+            err_obj = json.loads(raw_err)
+            if isinstance(err_obj, dict):
+                return _emit(err_obj, 1)
+        except Exception:
+            pass
+        return _emit({"ok": False, "tool": tool_name, "error": f"http_{exc.code}: {raw_err[:200]}"}, 1)
+    except Exception as exc:
+        # Persona exit code 3 + `unavailable` kind for unreachable / timed-out hub
+        hint = ""
+        if is_loopback and (isinstance(getattr(exc, "reason", None), PermissionError) or "operation not permitted" in str(exc).lower()):
+            hint = "（若当前处于只读终端沙箱，请以 unsandboxed 方式重试此 personos-tool 命令）"
+        return _emit(
+            {
+                "ok": False,
+                "kind": "unavailable",
+                "tool": tool_name,
+                "error": f"{tool_name} 无法连接 PersonOS Hub ({hub_url})：{exc}{hint}",
+            },
+            3,
+        )
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

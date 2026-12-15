@@ -1,0 +1,905 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		012C9CC4BEFBCEE0F4450B48 /* RoutinesTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94DD429827FE152E61379913 /* RoutinesTab.swift */; };
+		07A1DD44D4F087B79532094C /* MarkdownDocSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43183F9F35355CC32EDDB79C /* MarkdownDocSheet.swift */; };
+		12D7B3D221409040A03A9129 /* MemoryManageSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFE2D1796F0418B2ECCA455F /* MemoryManageSheet.swift */; };
+		13AF4AE4916AD66EBDE4280B /* RideTelemetrySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FF6269C0FF549D1F8725E86 /* RideTelemetrySheet.swift */; };
+		1579254406121E2EBA7F5C19 /* PersonOSModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 284344CC3029415CD0D6141E /* PersonOSModels.swift */; };
+		17B1E8F9F31F35B1A40EB303 /* CompanyResearchCardSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2951AEA2D0EBD39B25C56EF /* CompanyResearchCardSheet.swift */; };
+		189C094F5BEB6859A5555451 /* PlatformCompat.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDE55CBE04B396101CB92FF0 /* PlatformCompat.swift */; };
+		1EEA5F02D2083F51721E6F7E /* InvestingTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A507E0092942D001AC16E62 /* InvestingTab.swift */; };
+		1F639F6180A2C15E26F89AE1 /* SyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A930D0FB541FA65D3BBC910 /* SyncEngine.swift */; };
+		200FEBE24B586875B572D19E /* PersonOSWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F679E67B7B0B06DC991AC096 /* PersonOSWidget.swift */; };
+		21D351D96FEFA0A82BC5B0D4 /* RoutinesTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94DD429827FE152E61379913 /* RoutinesTab.swift */; };
+		246E08D1E9FACF3F4BE49665 /* EventKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CCD30587C4716E49D612537 /* EventKitManager.swift */; };
+		27ADDF753570C8D53EB791AC /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A254EF8D6E73FAF07C7051 /* HealthKitManager.swift */; };
+		35E0D7F31DA80E3409498EB5 /* InboxState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244B16F861FF6B9189320C2C /* InboxState.swift */; };
+		360ABFC7949F4F3F4F9D9691 /* AgentChatSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B8D780A02EA3C158C89E699 /* AgentChatSheet.swift */; };
+		386C3C9367878E609DFCE23C /* LocalNotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B6A2F50172264197FF092B0 /* LocalNotificationManager.swift */; };
+		3A3E29D3137532CE4FBC33AB /* AgentChatStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADCE02654FB6CB68B5A5AB00 /* AgentChatStore.swift */; };
+		3BFE9E33294ACBBAE73B3D24 /* LocalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E25DCCFE7081599E088FB22 /* LocalStore.swift */; };
+		3C3A5CA3202C73D382C75844 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C6C5645C7C38F3458AC08A /* RootTabView.swift */; };
+		3D2018118FF966FF5EAC8230 /* BodyTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A731F13678AE2935E56D311 /* BodyTab.swift */; };
+		408CDAF1E9FC6BBBC98D5467 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 92755B0B491745A8F235A40A /* Assets.xcassets */; };
+		4093C750C96D13821272CE75 /* MacRootSplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 146C377BB7567A9591C1F88D /* MacRootSplitView.swift */; };
+		41AF5598556F86A069DA2BF2 /* ChartsKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 273F2D47B758BB9788A271F3 /* ChartsKit.swift */; };
+		450EB3B5E1C699327EE13101 /* SystemTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84DB3238C1BE916A845426CE /* SystemTab.swift */; };
+		465B8099CBCBA9AD6A68D400 /* MemoryManageSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFE2D1796F0418B2ECCA455F /* MemoryManageSheet.swift */; };
+		466AD2F7AB58090433222AF1 /* CashflowTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7C76A2B1DBBF73B6AC13EEA /* CashflowTab.swift */; };
+		4743E538F9896A8379514D08 /* IntakeLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = C004B5CF4E167494FD2CAE05 /* IntakeLogger.swift */; };
+		492ABF18505CAEF6CF37FE37 /* PersonOSUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CE4CD0B25A7801FB6ECF3D /* PersonOSUITests.swift */; };
+		4B29D114248D7BABC4BCCC04 /* IntakeLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = C004B5CF4E167494FD2CAE05 /* IntakeLogger.swift */; };
+		4E2762DB6F2803DE77167CC0 /* PersonOSRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658DE31F01F07213A22A085C /* PersonOSRoute.swift */; };
+		4F858DA0111A3CA36F4CBC98 /* FinanceTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96B6D6B2DF1D2BBA095A5356 /* FinanceTab.swift */; };
+		5269FA84A5172280876AE3AA /* SystemTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84DB3238C1BE916A845426CE /* SystemTab.swift */; };
+		535045F13D58B70E7A1A5B62 /* PersonaMainChatComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA044676827793588A7B24C /* PersonaMainChatComponents.swift */; };
+		553402268786D49AAFECD5FB /* AgentChatCardsAndSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2898D94F400E58DBE7D7305A /* AgentChatCardsAndSheets.swift */; };
+		582DEEAED13050F1478E33B4 /* PersonOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C36F1A52964C0D0AC3AF1C /* PersonOSApp.swift */; };
+		585FC7080D8593A8681005D9 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D018547BC9A0E8B6323F338 /* DesignSystem.swift */; };
+		5A9C38DAF0E9C2E59018097E /* WidgetBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA924419B322C45AD4774D7D /* WidgetBridge.swift */; };
+		5C02B1D508797700EA84410F /* POSTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD8115DF2E93EF814338858A /* POSTheme.swift */; };
+		60EAF50AF1FC17CC2B5361A7 /* WidgetBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA924419B322C45AD4774D7D /* WidgetBridge.swift */; };
+		6375CC1F6AF7A61FDB0829D7 /* PlatformCompat.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDE55CBE04B396101CB92FF0 /* PlatformCompat.swift */; };
+		6B460C90FD90D1743ED1C5D5 /* FeedSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65DD6DC04BAA601E813A2D8D /* FeedSheetView.swift */; };
+		6E4283F23B1773A8B82C34A7 /* AgentChatStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADCE02654FB6CB68B5A5AB00 /* AgentChatStore.swift */; };
+		72460D7063D32D65CEC96393 /* TodayTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 992CC7960215B37E2AE1A524 /* TodayTab.swift */; };
+		7F1527F247C48547EC7946B3 /* MacRootSplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 146C377BB7567A9591C1F88D /* MacRootSplitView.swift */; };
+		80DD9F8D3C43860ED0784F18 /* PersonaMainChatComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA044676827793588A7B24C /* PersonaMainChatComponents.swift */; };
+		8357FD3EF1BD298D1DE51284 /* AgentChatSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B8D780A02EA3C158C89E699 /* AgentChatSheet.swift */; };
+		88D1342F6B26F9DBEE4FE024 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 41D4D362EB6998E6EAA73D40 /* SwiftUI.framework */; };
+		8E0C58500A43FADCB109686F /* CashflowTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7C76A2B1DBBF73B6AC13EEA /* CashflowTab.swift */; };
+		919A3ADF03C48A6FE7E56E15 /* TodayTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 992CC7960215B37E2AE1A524 /* TodayTab.swift */; };
+		925EB897F16C051114DC36CC /* SyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A930D0FB541FA65D3BBC910 /* SyncEngine.swift */; };
+		93CB11578226F60258AEE39C /* POSTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD8115DF2E93EF814338858A /* POSTheme.swift */; };
+		9656EBA5EB06E4989469D40F /* MarkdownDocSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43183F9F35355CC32EDDB79C /* MarkdownDocSheet.swift */; };
+		9D90EDF5953B9C126F540E9A /* FeedSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65DD6DC04BAA601E813A2D8D /* FeedSheetView.swift */; };
+		A0140EF82052633738447D8F /* SyncTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B66C98270EE8F47B919015B /* SyncTransport.swift */; };
+		A5ED2D6293C59DE59A3F6CDD /* PersonOSRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658DE31F01F07213A22A085C /* PersonOSRoute.swift */; };
+		A6A378107AD3038511D70852 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D018547BC9A0E8B6323F338 /* DesignSystem.swift */; };
+		A93A19BA49CDAA15EA7533F5 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A254EF8D6E73FAF07C7051 /* HealthKitManager.swift */; };
+		A943140490A3966972173FC7 /* BodyTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A731F13678AE2935E56D311 /* BodyTab.swift */; };
+		A94921CF32C1A50072162418 /* WidgetBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA924419B322C45AD4774D7D /* WidgetBridge.swift */; };
+		B23FDF7792A2BF7929531C8F /* SyncTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B66C98270EE8F47B919015B /* SyncTransport.swift */; };
+		B2B3FEA920E0FC8DBF741783 /* PersonOSWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9F99CC6468F25EEE68FFC3CF /* PersonOSWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B5285FE73073C0C2DE009524 /* PersonOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C36F1A52964C0D0AC3AF1C /* PersonOSApp.swift */; };
+		B80418644D803F119E9DB740 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 997E110653277A08116711DC /* WidgetKit.framework */; };
+		B804C78C7579608D4F766451 /* InvestingTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A507E0092942D001AC16E62 /* InvestingTab.swift */; };
+		B94606CB46C97B1C4A0D50ED /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C6C5645C7C38F3458AC08A /* RootTabView.swift */; };
+		BE88DFCFD10E4325966C875B /* LocalNotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B6A2F50172264197FF092B0 /* LocalNotificationManager.swift */; };
+		CA2D0541EF790D7C01E40CA4 /* PersonOSModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 284344CC3029415CD0D6141E /* PersonOSModels.swift */; };
+		CACE9F3E362EB98552CDDE06 /* POSTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD8115DF2E93EF814338858A /* POSTheme.swift */; };
+		CAFC253CD77C197EC5ED8EE8 /* FinanceTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96B6D6B2DF1D2BBA095A5356 /* FinanceTab.swift */; };
+		CBFE2ACA9382349BE943543F /* PersonOSRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658DE31F01F07213A22A085C /* PersonOSRoute.swift */; };
+		CDA8AC785907038CC69B3F08 /* InboxState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244B16F861FF6B9189320C2C /* InboxState.swift */; };
+		D3BE6E0D378A6C800D86F349 /* ChartsKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 273F2D47B758BB9788A271F3 /* ChartsKit.swift */; };
+		D55B68319361C570504CCBEB /* PersonOSIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = D37757B1195E75D9CCF63647 /* PersonOSIntents.swift */; };
+		E0D84606D94F2A1DFC214882 /* RideTelemetrySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FF6269C0FF549D1F8725E86 /* RideTelemetrySheet.swift */; };
+		E0D9D31B378B557F928625B3 /* PlatformCompat.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDE55CBE04B396101CB92FF0 /* PlatformCompat.swift */; };
+		E3FFBAA73E5A91863EBD9B2E /* AgentChatModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF12D9583ED57EFB6921407 /* AgentChatModels.swift */; };
+		E63573A94708973F7D244C66 /* AgentChatModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF12D9583ED57EFB6921407 /* AgentChatModels.swift */; };
+		E8F0A83DB97081121620E4CC /* CompanyResearchCardSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2951AEA2D0EBD39B25C56EF /* CompanyResearchCardSheet.swift */; };
+		F0D6CE7314EF372858C03083 /* EventKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CCD30587C4716E49D612537 /* EventKitManager.swift */; };
+		F26F6ED64A9A24D3BC30631B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 92755B0B491745A8F235A40A /* Assets.xcassets */; };
+		FB06E17CC3E4821872F9EA64 /* AgentChatCardsAndSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2898D94F400E58DBE7D7305A /* AgentChatCardsAndSheets.swift */; };
+		FCCD098146A43786EBDD964C /* LocalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E25DCCFE7081599E088FB22 /* LocalStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		42D8AD039F6CF1B87A1C84E2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 09F81CC90D4DF012AEE7A6FD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8279BABA9D947F49FF58C943;
+			remoteInfo = PersonOS;
+		};
+		F2B54C143172F5C9A3EAC655 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 09F81CC90D4DF012AEE7A6FD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9C6C6E273D57A55DCBEB36A5;
+			remoteInfo = PersonOSWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		87A52EDFB34EF133B627AD26 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B2B3FEA920E0FC8DBF741783 /* PersonOSWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0FF6269C0FF549D1F8725E86 /* RideTelemetrySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideTelemetrySheet.swift; sourceTree = "<group>"; };
+		146C377BB7567A9591C1F88D /* MacRootSplitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacRootSplitView.swift; sourceTree = "<group>"; };
+		244B16F861FF6B9189320C2C /* InboxState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InboxState.swift; sourceTree = "<group>"; };
+		273F2D47B758BB9788A271F3 /* ChartsKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartsKit.swift; sourceTree = "<group>"; };
+		284344CC3029415CD0D6141E /* PersonOSModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonOSModels.swift; sourceTree = "<group>"; };
+		2898D94F400E58DBE7D7305A /* AgentChatCardsAndSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentChatCardsAndSheets.swift; sourceTree = "<group>"; };
+		2CA044676827793588A7B24C /* PersonaMainChatComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonaMainChatComponents.swift; sourceTree = "<group>"; };
+		2FA3BB465F4D18A71533DE17 /* PersonOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PersonOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B6A2F50172264197FF092B0 /* LocalNotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalNotificationManager.swift; sourceTree = "<group>"; };
+		41D4D362EB6998E6EAA73D40 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		43183F9F35355CC32EDDB79C /* MarkdownDocSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownDocSheet.swift; sourceTree = "<group>"; };
+		5BF12D9583ED57EFB6921407 /* AgentChatModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentChatModels.swift; sourceTree = "<group>"; };
+		5CCD30587C4716E49D612537 /* EventKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventKitManager.swift; sourceTree = "<group>"; };
+		658DE31F01F07213A22A085C /* PersonOSRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonOSRoute.swift; sourceTree = "<group>"; };
+		65DD6DC04BAA601E813A2D8D /* FeedSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedSheetView.swift; sourceTree = "<group>"; };
+		76C6C5645C7C38F3458AC08A /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		7A731F13678AE2935E56D311 /* BodyTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyTab.swift; sourceTree = "<group>"; };
+		7B8D780A02EA3C158C89E699 /* AgentChatSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentChatSheet.swift; sourceTree = "<group>"; };
+		7D018547BC9A0E8B6323F338 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		84A254EF8D6E73FAF07C7051 /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		84DB3238C1BE916A845426CE /* SystemTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemTab.swift; sourceTree = "<group>"; };
+		8A507E0092942D001AC16E62 /* InvestingTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvestingTab.swift; sourceTree = "<group>"; };
+		8E25DCCFE7081599E088FB22 /* LocalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStore.swift; sourceTree = "<group>"; };
+		92755B0B491745A8F235A40A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		94DD429827FE152E61379913 /* RoutinesTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutinesTab.swift; sourceTree = "<group>"; };
+		96B6D6B2DF1D2BBA095A5356 /* FinanceTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceTab.swift; sourceTree = "<group>"; };
+		992CC7960215B37E2AE1A524 /* TodayTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayTab.swift; sourceTree = "<group>"; };
+		997E110653277A08116711DC /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		9A930D0FB541FA65D3BBC910 /* SyncEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncEngine.swift; sourceTree = "<group>"; };
+		9B66C98270EE8F47B919015B /* SyncTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncTransport.swift; sourceTree = "<group>"; };
+		9C82384046F08391BCA1A237 /* PersonOSMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PersonOSMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F99CC6468F25EEE68FFC3CF /* PersonOSWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PersonOSWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2951AEA2D0EBD39B25C56EF /* CompanyResearchCardSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanyResearchCardSheet.swift; sourceTree = "<group>"; };
+		ADCE02654FB6CB68B5A5AB00 /* AgentChatStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentChatStore.swift; sourceTree = "<group>"; };
+		B1C36F1A52964C0D0AC3AF1C /* PersonOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonOSApp.swift; sourceTree = "<group>"; };
+		BD8115DF2E93EF814338858A /* POSTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = POSTheme.swift; sourceTree = "<group>"; };
+		C004B5CF4E167494FD2CAE05 /* IntakeLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntakeLogger.swift; sourceTree = "<group>"; };
+		CA3E9EDCEC10A57004BCC06F /* PersonOSUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PersonOSUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA924419B322C45AD4774D7D /* WidgetBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetBridge.swift; sourceTree = "<group>"; };
+		D37757B1195E75D9CCF63647 /* PersonOSIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonOSIntents.swift; sourceTree = "<group>"; };
+		DFE2D1796F0418B2ECCA455F /* MemoryManageSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryManageSheet.swift; sourceTree = "<group>"; };
+		E2CE4CD0B25A7801FB6ECF3D /* PersonOSUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonOSUITests.swift; sourceTree = "<group>"; };
+		EDE55CBE04B396101CB92FF0 /* PlatformCompat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlatformCompat.swift; sourceTree = "<group>"; };
+		F679E67B7B0B06DC991AC096 /* PersonOSWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonOSWidget.swift; sourceTree = "<group>"; };
+		F7C76A2B1DBBF73B6AC13EEA /* CashflowTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CashflowTab.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		87CFF11928B31CCAAA956827 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B80418644D803F119E9DB740 /* WidgetKit.framework in Frameworks */,
+				88D1342F6B26F9DBEE4FE024 /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0815737B146156D81F0BC22E /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				6067ECFE07BBA3ABDB46E422 /* App */,
+				110C886F26019BCEA4EA8A8D /* Core */,
+				44A2FE7A8F5CAB61643F5A65 /* Models */,
+				832A3253AA6E5BEAB0221974 /* Shared */,
+				C0F21A8682F052F4CE7EE7F0 /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		110C886F26019BCEA4EA8A8D /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				5BF12D9583ED57EFB6921407 /* AgentChatModels.swift */,
+				ADCE02654FB6CB68B5A5AB00 /* AgentChatStore.swift */,
+				5CCD30587C4716E49D612537 /* EventKitManager.swift */,
+				84A254EF8D6E73FAF07C7051 /* HealthKitManager.swift */,
+				244B16F861FF6B9189320C2C /* InboxState.swift */,
+				3B6A2F50172264197FF092B0 /* LocalNotificationManager.swift */,
+				8E25DCCFE7081599E088FB22 /* LocalStore.swift */,
+				9A930D0FB541FA65D3BBC910 /* SyncEngine.swift */,
+				9B66C98270EE8F47B919015B /* SyncTransport.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		14098AC7772A1CA901D433F7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2FA3BB465F4D18A71533DE17 /* PersonOS.app */,
+				9C82384046F08391BCA1A237 /* PersonOSMac.app */,
+				CA3E9EDCEC10A57004BCC06F /* PersonOSUITests.xctest */,
+				9F99CC6468F25EEE68FFC3CF /* PersonOSWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2E1586572D579F25CCA6434B = {
+			isa = PBXGroup;
+			children = (
+				92755B0B491745A8F235A40A /* Assets.xcassets */,
+				0815737B146156D81F0BC22E /* Sources */,
+				5649336FB7D25E565F924B48 /* UITests */,
+				5459B19DF582A521C6814F71 /* Widget */,
+				A8C03F46AE4C2E73B9DCE450 /* Frameworks */,
+				14098AC7772A1CA901D433F7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		44A2FE7A8F5CAB61643F5A65 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				284344CC3029415CD0D6141E /* PersonOSModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5459B19DF582A521C6814F71 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				F679E67B7B0B06DC991AC096 /* PersonOSWidget.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		5649336FB7D25E565F924B48 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				E2CE4CD0B25A7801FB6ECF3D /* PersonOSUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		6067ECFE07BBA3ABDB46E422 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B1C36F1A52964C0D0AC3AF1C /* PersonOSApp.swift */,
+				D37757B1195E75D9CCF63647 /* PersonOSIntents.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		832A3253AA6E5BEAB0221974 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				658DE31F01F07213A22A085C /* PersonOSRoute.swift */,
+				EDE55CBE04B396101CB92FF0 /* PlatformCompat.swift */,
+				BD8115DF2E93EF814338858A /* POSTheme.swift */,
+				CA924419B322C45AD4774D7D /* WidgetBridge.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A8C03F46AE4C2E73B9DCE450 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				41D4D362EB6998E6EAA73D40 /* SwiftUI.framework */,
+				997E110653277A08116711DC /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C0F21A8682F052F4CE7EE7F0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2898D94F400E58DBE7D7305A /* AgentChatCardsAndSheets.swift */,
+				7B8D780A02EA3C158C89E699 /* AgentChatSheet.swift */,
+				7A731F13678AE2935E56D311 /* BodyTab.swift */,
+				F7C76A2B1DBBF73B6AC13EEA /* CashflowTab.swift */,
+				273F2D47B758BB9788A271F3 /* ChartsKit.swift */,
+				A2951AEA2D0EBD39B25C56EF /* CompanyResearchCardSheet.swift */,
+				7D018547BC9A0E8B6323F338 /* DesignSystem.swift */,
+				65DD6DC04BAA601E813A2D8D /* FeedSheetView.swift */,
+				96B6D6B2DF1D2BBA095A5356 /* FinanceTab.swift */,
+				C004B5CF4E167494FD2CAE05 /* IntakeLogger.swift */,
+				8A507E0092942D001AC16E62 /* InvestingTab.swift */,
+				146C377BB7567A9591C1F88D /* MacRootSplitView.swift */,
+				43183F9F35355CC32EDDB79C /* MarkdownDocSheet.swift */,
+				DFE2D1796F0418B2ECCA455F /* MemoryManageSheet.swift */,
+				2CA044676827793588A7B24C /* PersonaMainChatComponents.swift */,
+				0FF6269C0FF549D1F8725E86 /* RideTelemetrySheet.swift */,
+				76C6C5645C7C38F3458AC08A /* RootTabView.swift */,
+				94DD429827FE152E61379913 /* RoutinesTab.swift */,
+				84DB3238C1BE916A845426CE /* SystemTab.swift */,
+				992CC7960215B37E2AE1A524 /* TodayTab.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3603F77B40D4AB386460A8DF /* PersonOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 039C8E3918B665EC50141253 /* Build configuration list for PBXNativeTarget "PersonOSUITests" */;
+			buildPhases = (
+				2E0828CCE508935D1DC4605E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				55047859CC49099D46B6E064 /* PBXTargetDependency */,
+			);
+			name = PersonOSUITests;
+			packageProductDependencies = (
+			);
+			productName = PersonOSUITests;
+			productReference = CA3E9EDCEC10A57004BCC06F /* PersonOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		8279BABA9D947F49FF58C943 /* PersonOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 74EA7905824D2BCB9B57F5CB /* Build configuration list for PBXNativeTarget "PersonOS" */;
+			buildPhases = (
+				5C7442DD0BDEFB49FC85E004 /* Sources */,
+				76D595AD341581B8F34F0BB7 /* Resources */,
+				87A52EDFB34EF133B627AD26 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9EA168457B0DFDD8FCB10AA2 /* PBXTargetDependency */,
+			);
+			name = PersonOS;
+			packageProductDependencies = (
+			);
+			productName = PersonOS;
+			productReference = 2FA3BB465F4D18A71533DE17 /* PersonOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9C6C6E273D57A55DCBEB36A5 /* PersonOSWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19A0AE9871318303942CCEF6 /* Build configuration list for PBXNativeTarget "PersonOSWidget" */;
+			buildPhases = (
+				84BB027445D1785CE270C33E /* Sources */,
+				87CFF11928B31CCAAA956827 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PersonOSWidget;
+			packageProductDependencies = (
+			);
+			productName = PersonOSWidget;
+			productReference = 9F99CC6468F25EEE68FFC3CF /* PersonOSWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E77E69BB2B35B4709897901C /* PersonOSMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7710AB1373FF83344EA8932E /* Build configuration list for PBXNativeTarget "PersonOSMac" */;
+			buildPhases = (
+				86C6CA00ADBEB721E2CA2019 /* Sources */,
+				09894460F9D42570F292A05D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PersonOSMac;
+			packageProductDependencies = (
+			);
+			productName = PersonOSMac;
+			productReference = 9C82384046F08391BCA1A237 /* PersonOSMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		09F81CC90D4DF012AEE7A6FD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					3603F77B40D4AB386460A8DF = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 8279BABA9D947F49FF58C943;
+					};
+					8279BABA9D947F49FF58C943 = {
+						ProvisioningStyle = Automatic;
+					};
+					9C6C6E273D57A55DCBEB36A5 = {
+						ProvisioningStyle = Automatic;
+					};
+					E77E69BB2B35B4709897901C = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 352DCDFA00CA6896923E8CA1 /* Build configuration list for PBXProject "PersonOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2E1586572D579F25CCA6434B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 14098AC7772A1CA901D433F7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8279BABA9D947F49FF58C943 /* PersonOS */,
+				E77E69BB2B35B4709897901C /* PersonOSMac */,
+				9C6C6E273D57A55DCBEB36A5 /* PersonOSWidget */,
+				3603F77B40D4AB386460A8DF /* PersonOSUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		09894460F9D42570F292A05D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F26F6ED64A9A24D3BC30631B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		76D595AD341581B8F34F0BB7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				408CDAF1E9FC6BBBC98D5467 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2E0828CCE508935D1DC4605E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				492ABF18505CAEF6CF37FE37 /* PersonOSUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5C7442DD0BDEFB49FC85E004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB06E17CC3E4821872F9EA64 /* AgentChatCardsAndSheets.swift in Sources */,
+				E3FFBAA73E5A91863EBD9B2E /* AgentChatModels.swift in Sources */,
+				360ABFC7949F4F3F4F9D9691 /* AgentChatSheet.swift in Sources */,
+				6E4283F23B1773A8B82C34A7 /* AgentChatStore.swift in Sources */,
+				A943140490A3966972173FC7 /* BodyTab.swift in Sources */,
+				8E0C58500A43FADCB109686F /* CashflowTab.swift in Sources */,
+				41AF5598556F86A069DA2BF2 /* ChartsKit.swift in Sources */,
+				E8F0A83DB97081121620E4CC /* CompanyResearchCardSheet.swift in Sources */,
+				A6A378107AD3038511D70852 /* DesignSystem.swift in Sources */,
+				F0D6CE7314EF372858C03083 /* EventKitManager.swift in Sources */,
+				9D90EDF5953B9C126F540E9A /* FeedSheetView.swift in Sources */,
+				4F858DA0111A3CA36F4CBC98 /* FinanceTab.swift in Sources */,
+				A93A19BA49CDAA15EA7533F5 /* HealthKitManager.swift in Sources */,
+				35E0D7F31DA80E3409498EB5 /* InboxState.swift in Sources */,
+				4743E538F9896A8379514D08 /* IntakeLogger.swift in Sources */,
+				B804C78C7579608D4F766451 /* InvestingTab.swift in Sources */,
+				BE88DFCFD10E4325966C875B /* LocalNotificationManager.swift in Sources */,
+				FCCD098146A43786EBDD964C /* LocalStore.swift in Sources */,
+				7F1527F247C48547EC7946B3 /* MacRootSplitView.swift in Sources */,
+				9656EBA5EB06E4989469D40F /* MarkdownDocSheet.swift in Sources */,
+				465B8099CBCBA9AD6A68D400 /* MemoryManageSheet.swift in Sources */,
+				CACE9F3E362EB98552CDDE06 /* POSTheme.swift in Sources */,
+				582DEEAED13050F1478E33B4 /* PersonOSApp.swift in Sources */,
+				D55B68319361C570504CCBEB /* PersonOSIntents.swift in Sources */,
+				1579254406121E2EBA7F5C19 /* PersonOSModels.swift in Sources */,
+				4E2762DB6F2803DE77167CC0 /* PersonOSRoute.swift in Sources */,
+				535045F13D58B70E7A1A5B62 /* PersonaMainChatComponents.swift in Sources */,
+				6375CC1F6AF7A61FDB0829D7 /* PlatformCompat.swift in Sources */,
+				13AF4AE4916AD66EBDE4280B /* RideTelemetrySheet.swift in Sources */,
+				3C3A5CA3202C73D382C75844 /* RootTabView.swift in Sources */,
+				012C9CC4BEFBCEE0F4450B48 /* RoutinesTab.swift in Sources */,
+				925EB897F16C051114DC36CC /* SyncEngine.swift in Sources */,
+				B23FDF7792A2BF7929531C8F /* SyncTransport.swift in Sources */,
+				450EB3B5E1C699327EE13101 /* SystemTab.swift in Sources */,
+				919A3ADF03C48A6FE7E56E15 /* TodayTab.swift in Sources */,
+				5A9C38DAF0E9C2E59018097E /* WidgetBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84BB027445D1785CE270C33E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				93CB11578226F60258AEE39C /* POSTheme.swift in Sources */,
+				A5ED2D6293C59DE59A3F6CDD /* PersonOSRoute.swift in Sources */,
+				200FEBE24B586875B572D19E /* PersonOSWidget.swift in Sources */,
+				189C094F5BEB6859A5555451 /* PlatformCompat.swift in Sources */,
+				60EAF50AF1FC17CC2B5361A7 /* WidgetBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		86C6CA00ADBEB721E2CA2019 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				553402268786D49AAFECD5FB /* AgentChatCardsAndSheets.swift in Sources */,
+				E63573A94708973F7D244C66 /* AgentChatModels.swift in Sources */,
+				8357FD3EF1BD298D1DE51284 /* AgentChatSheet.swift in Sources */,
+				3A3E29D3137532CE4FBC33AB /* AgentChatStore.swift in Sources */,
+				3D2018118FF966FF5EAC8230 /* BodyTab.swift in Sources */,
+				466AD2F7AB58090433222AF1 /* CashflowTab.swift in Sources */,
+				D3BE6E0D378A6C800D86F349 /* ChartsKit.swift in Sources */,
+				17B1E8F9F31F35B1A40EB303 /* CompanyResearchCardSheet.swift in Sources */,
+				585FC7080D8593A8681005D9 /* DesignSystem.swift in Sources */,
+				246E08D1E9FACF3F4BE49665 /* EventKitManager.swift in Sources */,
+				6B460C90FD90D1743ED1C5D5 /* FeedSheetView.swift in Sources */,
+				CAFC253CD77C197EC5ED8EE8 /* FinanceTab.swift in Sources */,
+				27ADDF753570C8D53EB791AC /* HealthKitManager.swift in Sources */,
+				CDA8AC785907038CC69B3F08 /* InboxState.swift in Sources */,
+				4B29D114248D7BABC4BCCC04 /* IntakeLogger.swift in Sources */,
+				1EEA5F02D2083F51721E6F7E /* InvestingTab.swift in Sources */,
+				386C3C9367878E609DFCE23C /* LocalNotificationManager.swift in Sources */,
+				3BFE9E33294ACBBAE73B3D24 /* LocalStore.swift in Sources */,
+				4093C750C96D13821272CE75 /* MacRootSplitView.swift in Sources */,
+				07A1DD44D4F087B79532094C /* MarkdownDocSheet.swift in Sources */,
+				12D7B3D221409040A03A9129 /* MemoryManageSheet.swift in Sources */,
+				5C02B1D508797700EA84410F /* POSTheme.swift in Sources */,
+				B5285FE73073C0C2DE009524 /* PersonOSApp.swift in Sources */,
+				CA2D0541EF790D7C01E40CA4 /* PersonOSModels.swift in Sources */,
+				CBFE2ACA9382349BE943543F /* PersonOSRoute.swift in Sources */,
+				80DD9F8D3C43860ED0784F18 /* PersonaMainChatComponents.swift in Sources */,
+				E0D9D31B378B557F928625B3 /* PlatformCompat.swift in Sources */,
+				E0D84606D94F2A1DFC214882 /* RideTelemetrySheet.swift in Sources */,
+				B94606CB46C97B1C4A0D50ED /* RootTabView.swift in Sources */,
+				21D351D96FEFA0A82BC5B0D4 /* RoutinesTab.swift in Sources */,
+				1F639F6180A2C15E26F89AE1 /* SyncEngine.swift in Sources */,
+				A0140EF82052633738447D8F /* SyncTransport.swift in Sources */,
+				5269FA84A5172280876AE3AA /* SystemTab.swift in Sources */,
+				72460D7063D32D65CEC96393 /* TodayTab.swift in Sources */,
+				A94921CF32C1A50072162418 /* WidgetBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		55047859CC49099D46B6E064 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8279BABA9D947F49FF58C943 /* PersonOS */;
+			targetProxy = 42D8AD039F6CF1B87A1C84E2 /* PBXContainerItemProxy */;
+		};
+		9EA168457B0DFDD8FCB10AA2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9C6C6E273D57A55DCBEB36A5 /* PersonOSWidget */;
+			targetProxy = F2B54C143172F5C9A3EAC655 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0ADFD41A8D5E92DF4EE05B7A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		20FEA02E4EAA447D5FC476CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.personos.ios.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = PersonOS;
+			};
+			name = Debug;
+		};
+		495BFFF28C09340A7497872E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PersonOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personos.ios;
+				PRODUCT_NAME = PersonOS;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		58A25FC9CD0F3C13CE14BDD8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		8A6C4F962D2A305ACD52D42E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = macOS/PersonOSMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personos.mac;
+				PRODUCT_NAME = PersonOS;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		903B106071B16D47ED32F342 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = macOS/PersonOSMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personos.mac;
+				PRODUCT_NAME = PersonOS;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		9796B54648AA56AEA2A31D15 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.personos.ios.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = PersonOS;
+			};
+			name = Release;
+		};
+		993314DE857ACDFDFD440EB5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/PersonOSWidget.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Widget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personos.ios.widget;
+				PRODUCT_NAME = PersonOSWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F52E38B81CFA7416C755801A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/PersonOSWidget.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Widget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personos.ios.widget;
+				PRODUCT_NAME = PersonOSWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F8EC1B758DDDE4D0383083C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PersonOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personos.ios;
+				PRODUCT_NAME = PersonOS;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		039C8E3918B665EC50141253 /* Build configuration list for PBXNativeTarget "PersonOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20FEA02E4EAA447D5FC476CF /* Debug */,
+				9796B54648AA56AEA2A31D15 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		19A0AE9871318303942CCEF6 /* Build configuration list for PBXNativeTarget "PersonOSWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F52E38B81CFA7416C755801A /* Debug */,
+				993314DE857ACDFDFD440EB5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		352DCDFA00CA6896923E8CA1 /* Build configuration list for PBXProject "PersonOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0ADFD41A8D5E92DF4EE05B7A /* Debug */,
+				58A25FC9CD0F3C13CE14BDD8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		74EA7905824D2BCB9B57F5CB /* Build configuration list for PBXNativeTarget "PersonOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8EC1B758DDDE4D0383083C1 /* Debug */,
+				495BFFF28C09340A7497872E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7710AB1373FF83344EA8932E /* Build configuration list for PBXNativeTarget "PersonOSMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				903B106071B16D47ED32F342 /* Debug */,
+				8A6C4F962D2A305ACD52D42E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 09F81CC90D4DF012AEE7A6FD /* Project object */;
+}

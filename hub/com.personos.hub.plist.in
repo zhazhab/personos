@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.personos.hub</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>__PYTHON_BIN__</string>
+        <string>__PERSONOS_ROOT__/hub/server.py</string>
+        <string>--port</string>
+        <string>8790</string>
+        <string>--lan</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>__PERSONOS_ROOT__</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>__LOG_ROOT__/hub.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>__LOG_ROOT__/hub.err.log</string>
+</dict>
+</plist>

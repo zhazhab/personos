@@ -1,0 +1,36 @@
+# macOS / editor noise
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+*.swp
+*.tmp
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Domain sub-projects keep their own independent Git repos & privacy rules (also covers worktree symlinks)
+/domains
+
+# Derived per-device hub summaries & routine run artifacts (always rebuildable / personal local)
+hub/data/
+routines/data/
+
+# Personal profile overrides (kept local in iCloud; Git tracks *.example.* templates)
+profile/USER.md
+profile/goals.json
+
+# Local machine state
+.local/
+.worktrees/
+mcp-gateway/
+
+# iOS local signing credentials, derived data & build artifacts
+ios/.local_signing.env
+ios/.last_ios_resign
+ios/build/
+ios/**/DerivedData/
+ios/**/xcuserdata/
+ios/**/*.xcodeproj/project.xcworkspace/xcuserdata/
